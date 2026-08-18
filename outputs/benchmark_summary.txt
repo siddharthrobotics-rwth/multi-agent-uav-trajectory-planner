@@ -1,0 +1,7 @@
+Scenarios: 100
+Seed: 7
+Straight-line feasibility: 5.0%
+Optimized feasibility: 100.0%
+Mean optimizer solve time: 0.058 s
+Mean straight-line path length: 45.187 m
+Mean optimized path length: 45.624 m
